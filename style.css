@@ -2,11 +2,11 @@
 --bg:#f6f1ea;--surface:#fffdf9;--fg:#2b2520;--muted:#7a6f66;--line:#e8dfd3;
 --point:#8b5e3c;--point-soft:#f1e4d6;--warn:#b8503f;--warn-soft:#f8e5e0;--ok:#4f7a4a;--ok-soft:#e4efdf;
 --shadow:0 1px 2px rgba(60,40,20,.05),0 6px 20px rgba(60,40,20,.06);
---ph-food:#f4e2c8;--ph-fruit:#fbdcc0;--ph-drink:#d8e9f0;--ph-living:#e3e6f3;--ph-health:#e2efe0;--ph-etc:#ece6df}
+--ph-food:#f4e2c8;--ph-fruit:#fbdcc0;--ph-drink:#d8e9f0;--ph-living:#e3e6f3;--ph-health:#e2efe0;--ph-travel:#dfe8f5;--ph-etc:#ece6df}
 @media (prefers-color-scheme:dark){:root{
 --bg:#1b1916;--surface:#24211d;--fg:#eee7df;--muted:#a99e93;--line:#3a352f;
 --point:#d9a77c;--point-soft:#3b2f24;--warn:#e8907f;--warn-soft:#3d2622;--ok:#9cc795;--ok-soft:#26321f;
---shadow:none;--ph-food:#3a3124;--ph-fruit:#3d2e22;--ph-drink:#22333a;--ph-living:#2b2e3b;--ph-health:#27332a;--ph-etc:#322d27}}
+--shadow:none;--ph-food:#3a3124;--ph-fruit:#3d2e22;--ph-drink:#22333a;--ph-living:#2b2e3b;--ph-health:#27332a;--ph-travel:#263040;--ph-etc:#322d27}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font:16.5px/1.75 Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
@@ -56,7 +56,7 @@ main.wrap{padding-bottom:56px}
 .pcard .chip{align-self:flex-start}
 /* 사진 대신 자리 표시 */
 .ph{width:100%;height:100%;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:18px;text-align:center;background:var(--ph-etc)}
-.ph-food{background:var(--ph-food)}.ph-fruit{background:var(--ph-fruit)}.ph-drink{background:var(--ph-drink)}.ph-living{background:var(--ph-living)}.ph-health{background:var(--ph-health)}
+.ph-food{background:var(--ph-food)}.ph-fruit{background:var(--ph-fruit)}.ph-drink{background:var(--ph-drink)}.ph-living{background:var(--ph-living)}.ph-health{background:var(--ph-health)}.ph-travel{background:var(--ph-travel)}
 .ph-icon{font-size:54px;line-height:1}
 .ph-name{font-weight:700;font-size:15px;line-height:1.4}
 .ph-note{font-size:12.5px;color:var(--muted);line-height:1.5}
