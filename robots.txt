@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://madeinstar.github.io/sitemap.xml
+
+#DaumWebMasterTool:6883c9e82c72f70b07bdf9cdeada702c5a627545c6e87addf134a72a726c70bd:ANvGM16H7lreemQleAEgWQ==
